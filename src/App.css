@@ -1,0 +1,172 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color: #0f0f0f;
+  background-color: #f6f6f6;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+.app {
+  margin: 0;
+  padding: 24px;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+input,
+button {
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  color: #0f0f0f;
+  background-color: #ffffff;
+  transition: border-color 0.25s;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #396cd8;
+}
+
+button:active {
+  border-color: #396cd8;
+  background-color: #e8e8e8;
+}
+
+input,
+button {
+  outline: none;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.search-field {
+  flex: 1;
+}
+
+.namecard-table,
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.namecard-table th,
+.namecard-table td,
+.detail-table th,
+.detail-table td {
+  border: 1px solid #d0d0d0;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.namecard-table thead {
+  background-color: #e8e8e8;
+}
+
+.namecard-table tbody tr {
+  cursor: pointer;
+}
+
+.namecard-table tbody tr:hover {
+  background-color: #eef2ff;
+}
+
+.detail-table th {
+  width: 8em;
+  background-color: #e8e8e8;
+  white-space: nowrap;
+}
+
+.detail-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-image {
+  display: flex;
+  justify-content: center;
+}
+
+.detail-image img {
+  max-width: 100%;
+  max-height: 320px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  height: 180px;
+  border: 1px dashed #b0b0b0;
+  border-radius: 4px;
+  color: #808080;
+}
+
+.empty-message {
+  color: #808080;
+}
+
+.error-message {
+  color: #c0392b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f6f6f6;
+    background-color: #2f2f2f;
+  }
+
+  input,
+  button {
+    color: #ffffff;
+    background-color: #0f0f0f98;
+    border-color: #4a4a4a;
+  }
+
+  button:active {
+    background-color: #0f0f0f69;
+  }
+
+  .namecard-table th,
+  .namecard-table td,
+  .detail-table th,
+  .detail-table td {
+    border-color: #4a4a4a;
+  }
+
+  .namecard-table thead,
+  .detail-table th {
+    background-color: #1f1f1f;
+  }
+
+  .namecard-table tbody tr:hover {
+    background-color: #26314f;
+  }
+
+  .image-placeholder {
+    border-color: #5a5a5a;
+    color: #a0a0a0;
+  }
+}
